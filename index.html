@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stephane · Portfolio</title>
+  <meta name="description" content="Maths and statistics student. Projects in Lean 4, data analysis and pure maths.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== EDIT ME: everything inside <main> is plain HTML. Replace the [placeholders]. ===== -->
+  <header class="nav">
+    <a class="brand" href="#top">Stephane</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Maths &amp; Statistics · RMIT, Melbourne</p>
+      <h1>Hi, I'm Stephane.</h1>
+      <p class="lead">I study mathematics and statistics and like building things from the foundations up: from measure-theoretic probability to the real numbers in Lean&nbsp;4.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="https://github.com/dostephanedo-rgb" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="two-col">
+        <p>[Write 2–3 sentences about yourself: what you study, what you're working towards, what you enjoy.]</p>
+        <ul class="facts">
+          <li><span>Studying</span> Mathematics &amp; Statistics, RMIT</li>
+          <li><span>Interests</span> Measure theory, differential geometry, algebra, graph theory</li>
+          <li><span>Languages</span> English, Vietnamese</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <!-- Copy an <article class="card"> block to add a project. -->
+        <article class="card">
+          <h3>Constructing ℝ in Lean 4</h3>
+          <p>Building the integers, rationals and reals from scratch with equivalence classes, and proving their properties in Lean&nbsp;4.</p>
+          <ul class="tags"><li>Lean 4</li><li>Foundations</li><li>In progress</li></ul>
+          <a class="link" href="https://github.com/dostephanedo-rgb/First-attemp-at-constructing-real-number-in-lean-4" target="_blank" rel="noopener">View repository →</a>
+        </article>
+
+        <article class="card">
+          <h3>Linear regression from scratch</h3>
+          <p>[Short description: least squares, RSS, simple and multiple regression implemented in code.]</p>
+          <ul class="tags"><li>Statistics</li><li>[Language]</li></ul>
+          <a class="link" href="#">[Link] →</a>
+        </article>
+
+        <article class="card">
+          <h3>Measure-theoretic statistics notes</h3>
+          <p>[Short description: rebuilding probability and statistics on σ-algebras, measures and random variables as measurable maps.]</p>
+          <ul class="tags"><li>Probability</li><li>Measure theory</li></ul>
+          <a class="link" href="#">[Link] →</a>
+        </article>
+
+        <article class="card placeholder">
+          <h3>[Project title]</h3>
+          <p>[What it is, what you did, what you learned.]</p>
+          <ul class="tags"><li>[Tag]</li><li>[Tag]</li></ul>
+          <a class="link" href="#">[Link] →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Mathematics</h3>
+          <ul><li>Calculus &amp; differential equations</li><li>Probability &amp; statistics</li><li>Linear regression</li><li>Proof writing</li></ul>
+        </div>
+        <div>
+          <h3>Tools</h3>
+          <ul><li>Lean 4</li><li>LaTeX</li><li>Git &amp; GitHub</li><li>Obsidian, Desmos, VS Code</li></ul>
+        </div>
+        <div>
+          <h3>Currently learning</h3>
+          <ul><li>Measure-theoretic probability</li><li>Lebesgue integration</li><li>[Add more]</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>The easiest way to reach me is through GitHub. [Add an email or LinkedIn link here if you want to.]</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/dostephanedo-rgb" target="_blank" rel="noopener">github.com/dostephanedo-rgb</a>
+        <!-- <a class="btn" href="mailto:you@example.com">Email</a> -->
+        <!-- <a class="btn" href="https://www.linkedin.com/in/your-name">LinkedIn</a> -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Stephane · Hosted on GitHub Pages</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
